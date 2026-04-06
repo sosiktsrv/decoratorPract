@@ -8,11 +8,11 @@ public class SnowBerriesDecorator extends DishDecorator {
 
     @Override
     public String getDescription() {
-        return wrappee.getDescription() + " + Снежные ягоды";
+        return super.Wrappee().getDescription() + " + Снежные ягоды";
     }
 
     @Override
     public int getCost() {
-        return wrappee.getCost() + 5;
+        return super.Wrappee().getCost() + 5;
     }
 }
